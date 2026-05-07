@@ -1,5 +1,14 @@
 ## INTRODUCTION 👋
-** University : ** UTE
+**University :** UTE  
+**Position :** Student  
+**Contact :** khoaphamwestend@gmail.com
+
+### 💻 Tech Stack
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Arduino](https://img.shields.io/badge/ARDUINO-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 <!--
 **Dkhoa282882/Dkhoa282882** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
